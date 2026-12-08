@@ -29,12 +29,17 @@ const About = () => {
         <h2 className={styles.sectionHeadText}>Overview.</h2>
       </motion.div>
 
-      <motion.p className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]' variants={fadeIn( "", "", 0.1, 1)}>
-    i am a skilled developper with expertise in fffffffffffffffffffffffffffffffffggggggggggggggggggggggggggggggggggggggggggggggg
-    gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg
-      </motion.p>
+      <div className='mt-6 flex flex-col md:flex-row items-center gap-10'>
+        <img className='w-60 h-60 md:w-72 md:h-72 object-contain shrink-0 rounded-2xl ' src={logo} />
 
-      <img src={logo} />
+        <motion.p className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px] initial="hidden" whileInView="show" viewport={{ once: true, amount: 0.25 }}' variants={fadeIn( "", "", 0.1, 1)}>
+          I’m a Full-Stack Web Developer holding a Licence Professionnelle in Computer Science, specializing in React, Next.js, TypeScript, Node.js, and Tailwind CSS. Through both my academic training and two years of dedicated, self-directed engineering, I’ve built complete applications from database schema to deployment—including Shopcart, a full-stack e-commerce platform with Stripe payments and Sanity CMS, and Outpost, a full-stack web application built with modern authentication and cloud database architecture. I’m passionate about writing clean, maintainable code, managing workflows with Git and GitHub, and contributing to a collaborative development team where I can ship reliable products and keep growing as an engineer.
+        </motion.p>
+      </div>
+
+      
+      <br />
+      
     </>
   )
 }

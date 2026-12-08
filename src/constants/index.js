@@ -6,6 +6,7 @@ import {
   javascript,
   typescript,
   html,
+  nextjs,
   css,
   reactjs,
   redux,
@@ -15,14 +16,17 @@ import {
   git,
   figma,
   docker,
-  meta,
-  starbucks,
-  tesla,
+  pc,
+  ibntofail,
+  essiam,
+  
   shopify,
   carrent,
   jobit,
   tripguide,
   threejs,
+  outpost,
+  shopcart,
 } from "../assets";
 
 export const navLinks = [
@@ -96,10 +100,12 @@ const technologies = [
     name: "MongoDB",
     icon: mongodb,
   },
+  
   {
-    name: "Three JS",
-    icon: threejs,
+    name: "Next JS",
+    icon: nextjs,
   },
+  
   {
     name: "git",
     icon: git,
@@ -116,57 +122,56 @@ const technologies = [
 
 const experiences = [
   {
-    title: "React.js Developer",
-    company_name: "Starbucks",
-    icon: starbucks,
+    title: "2-Year Studies in Computer Science (Bac+2)",
+    company_name: "Essiam",
+    icon: essiam,
     iconBg: "#383E56",
-    date: "March 2020 - April 2021",
+    date: " 2021 - 2023",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Built core foundations in frontend and backend web development using HTML, CSS, JavaScript, and PHP.",
+      "Designed relational database schemas and information systems using the Merise modeling methodology.",
+      "Developed strong proficiency in technical documentation, data organization, and office productivity tools (Microsoft Word & Excel).",
     ],
   },
   {
-    title: "React Native Developer",
-    company_name: "Tesla",
-    icon: tesla,
-    iconBg: "#E6DEDD",
-    date: "Jan 2021 - Feb 2022",
+    title: "Licence Professionnelle in Computer Science",
+    company_name: "University Ibn Tofaïl  Kénitra",
+    icon: ibntofail,
+    iconBg: "#383E56",
+    date: " 2024 - 2025",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Completed specialized coursework in web development, relational databases, software engineering, and object-oriented programming.",
+      "Built academic and capstone projects applying modern frontend and backend architectures",
+      "Strengthened problem-solving, version control (Git/GitHub), and clean code practices.",
     ],
   },
+
   {
-    title: "Web Developer",
-    company_name: "Shopify",
+    title: "Self-Directed Full-Stack Development",
+    company_name: "Independent Study & Project Builds",
+    icon: pc,
+    iconBg: "#383E56",
+    date: " 2025 - 2026",
+    points: [
+      "Dedicated  year of intensive self-study to mastering modern JavaScript/TypeScript ecosystems (React, Next.js, Node.js, Express)",
+      "Managed source control across all projects with Git and GitHub, maintaining structured repositories, feature branches, and clean commit histories.",
+      
+    ],
+  },
+
+  {
+    title: "Full-Stack E-Commerce Platform (Shopcart)",
+    company_name: "Next.js • Sanity CMS • Stripe • Clerk",
     icon: shopify,
     iconBg: "#383E56",
-    date: "Jan 2022 - Jan 2023",
+    date: " 2026 - Present",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Developed a full-stack e-commerce storefront with Next.js App Router, TypeScript, Tailwind CSS, and Sanity CMS with TypeGen.",
+      "Implemented persistent client-side cart and wishlist state with Zustand alongside Clerk authentication gates.",
+      "Integrated Stripe Checkout Server Actions and verified webhook handlers to automate order creation and inventory updates.",
     ],
   },
-  {
-    title: "Full stack Developer",
-    company_name: "Meta",
-    icon: meta,
-    iconBg: "#E6DEDD",
-    date: "Jan 2023 - Present",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
-  },
+  
 ];
 
 const testimonials = [
@@ -198,46 +203,46 @@ const testimonials = [
 
 const projects = [
   {
-    name: "Car Rent",
+    name: "Agentic Workspace Platform (Outpost)",
     description:
-      "Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.",
+      "Collaborative AI workspace enabling teams to brainstorm on an interactive visual canvas, co-write documents in real time with an AI agent, and organize project workflows seamlessly.",
     tags: [
       {
-        name: "react",
+        name: "TypeScript",
         color: "blue-text-gradient",
       },
       {
-        name: "mongodb",
+        name: "Supabase",
         color: "green-text-gradient",
       },
       {
-        name: "tailwind",
+        name: "Next js",
         color: "pink-text-gradient",
       },
     ],
-    image: carrent,
-    source_code_link: "https://github.com/",
+    image: outpost,
+    source_code_link: "https://github.com/ZaidBelayachi/outpost",
   },
   {
-    name: "Job IT",
+    name: "Ecommerce Website (Shopcart)",
     description:
-      "Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location.",
+      "Full-stack e-commerce storefront featuring dynamic product filtering, persistent cart and wishlist management, Clerk authentication, Stripe checkout with automated webhook order processing, and Sanity CMS inventory management.",
     tags: [
       {
-        name: "react",
+        name: "react / nextjs",
         color: "blue-text-gradient",
       },
       {
-        name: "restapi",
+        name: "stripe",
         color: "green-text-gradient",
       },
       {
-        name: "scss",
+        name: "sanity",
         color: "pink-text-gradient",
       },
     ],
-    image: jobit,
-    source_code_link: "https://github.com/",
+    image: shopcart,
+    source_code_link: "https://github.com/ZaidBelayachi/ShopCart_ecommerce",
   },
   {
     name: "Trip Guide",

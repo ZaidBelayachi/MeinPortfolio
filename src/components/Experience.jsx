@@ -39,8 +39,8 @@ const Experience = () => {
   return (
     <>
       <motion.div variants={textVariant()} >
-        <p className={styles.sectionSubText}>What i have done so far </p>
-        <h2 className={styles.sectionHeadText}>Work Experience.</h2>
+        <p className={styles.sectionSubText}>MY JOURNEY SO FAR </p>
+        <h2 className={styles.sectionHeadText}>Academic & Dev Journey</h2>
       </motion.div>
 
       <div className='mt-20 flex flex-col '>

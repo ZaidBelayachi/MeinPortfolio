@@ -7,17 +7,17 @@ import {projects} from '../constants';
 import {fadeIn, textVariant} from '../utils/motion';
 
 
-const ProjectCard = ({index, name, description, tags, image, source_code_Link}) => {
+const ProjectCard = ({index, name, description, tags, image, source_code_link}) => {
   return (
     <motion.div variants={fadeIn("up", "spring", index * 0.5, 0.75)}>
       <Tilt options={{max:45, scale:1, speed:450}} className='bg-tertiary p-5 rounded-2xl sm:w-[360px] w-full'>
         <div className='relative w-full h-[230px]'>
           <img src={image} alt={name} className='w-full h-full object-cover rounded-2xl ' />
           <div className='absolute inset-0 flex justify-end m-3 card-img_hover '>
-            <div onClick={() => window.open(source_code_Link, "_blank")} 
+            <div onClick={() => window.open(source_code_link, "_blank")} 
             className='black-gradient w-10 h-10 rounded-full flex justify-center items-center cursor-pointer '>
               <img src={github} alt='github' className='w-1/2 h-1/2 object-contain' />
-            </div>
+            </div>                                       
           </div>
         </div>
 
@@ -48,10 +48,7 @@ const Works = () => {
 
     <div className='w-full flex'>
       <motion.p variants={fadeIn("","",0.1,1)} className='mt-3 text-secondary text-[17px] max-w-3xl leading-[30px]'>
-      Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers
+      Here is a selection of full-stack applications I have engineered using Next.js, React, and TypeScript. Each project demonstrates how I turn product requirements into clean, responsive interfaces backed by reliable databases, authentication, and third-party APIs, with source code linked for each build.
       </motion.p>
     </div>
     

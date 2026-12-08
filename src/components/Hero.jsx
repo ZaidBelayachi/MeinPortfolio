@@ -16,8 +16,8 @@ const Hero = () => {
             <div className='w-1 sm:h-80 h-40 violet-gradient' />
           </div>
           <div>
-            <h1 className={`${styles.heroHeadText} text-white`}>Hi, I'm <span className='text-[#915eff]'>Zaid</span></h1>
-            <p className={`${styles.heroSubText} mt-2 text-white-100`}>I develop 3D Visuals, user <br className='sm:block hidden' /> interfaces and web applications</p>
+            <h1 className={`${styles.heroHeadText} text-white`}>Hi, I'm <span className='text-[#b390fc]'>Zaid</span></h1>
+            <p className={`${styles.heroSubText} mt-2 text-white-100`}>I develop modern, full-stack web applications <br className='sm:block hidden' /> and responsive user interfaces</p>
           </div>
           </div>
 
