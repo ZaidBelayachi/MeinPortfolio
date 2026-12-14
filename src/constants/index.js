@@ -222,6 +222,7 @@ const projects = [
     ],
     image: outpost,
     source_code_link: "https://github.com/ZaidBelayachi/outpost",
+    live_link: "https://outpost-seven-alpha.vercel.app",
   },
   {
     name: "Ecommerce Website (Shopcart)",
@@ -243,6 +244,7 @@ const projects = [
     ],
     image: shopcart,
     source_code_link: "https://github.com/ZaidBelayachi/ShopCart_ecommerce",
+    live_link: "https://shop-cart-ecommerce-nine.vercel.app",
   },
   {
     name: "Trip Guide",
